@@ -1,5 +1,5 @@
 <?php
-
+var_dump($_POST); die;
 $name 			= $_POST['name'];
 $university 	= $_POST['university'];
 $level 			= $_POST['level'];
